@@ -23,6 +23,7 @@
 
 ***
 ## bugs
+* пропали изоброжения цифр в бою на Linux [renderer/rendering_method="gl_compatibility"]
 ***
 ## ideas
 * изменить маштаб игрока 
